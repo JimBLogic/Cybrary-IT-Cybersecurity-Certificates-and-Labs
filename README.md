@@ -1,6 +1,6 @@
 # Cybrary IT & Cybersecurity Learning Portfolio
 
-**English** · [Español](README.es.md) · [Professional portfolio](https://jimblogic.github.io/#certifications)
+**English** · [Español](README.es.md) · [Professional portfolio](https://jimblogic.github.io/certifications/)
 
 A record of completed foundational IT and cybersecurity training, with direct links to the original course and lab completion PDFs.
 
@@ -74,4 +74,4 @@ These topics summarise the training records, not independent technical proficien
 
 This repository indexes **16 dated course and lab completion records** from Cybrary. The direct PDF links above support review of personal training progress; they are not course solutions, professional security experience, or evidence of passing the CompTIA Security+ certification exam. The Security+ labels identify Cybrary coursework.
 
-[Explore my wider training and projects](https://jimblogic.github.io/#certifications).
+[Explore my wider training and projects](https://jimblogic.github.io/certifications/).
