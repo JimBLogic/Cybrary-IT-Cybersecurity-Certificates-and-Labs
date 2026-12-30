@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img" aria-labelledby="title description">
+  <title id="title">CYBRARY · REGISTRO FORMATIVO</title>
+  <desc id="description">Resumen: 9 cursos completados, 7 laboratorios, registros entre 2024 y 2025.</desc>
+  <rect x="0" y="0" width="900" height="250" rx="18" fill="#101827"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="34" y="46" font-size="21" font-weight="650" fill="#eaf1fa" letter-spacing="1">CYBRARY · REGISTRO FORMATIVO</text>
+    <g transform="translate(34 70)">
+      <rect width="260" height="112" rx="12" fill="#182538" stroke="#33465e"/>
+      <text x="18" y="53" font-size="39" font-weight="700" fill="#58a6ff">09</text>
+      <text x="18" y="84" font-size="17" font-weight="500" fill="#eaf1fa">Cursos completados</text>
+    </g>
+    <g transform="translate(320 70)">
+      <rect width="260" height="112" rx="12" fill="#182538" stroke="#33465e"/>
+      <text x="18" y="53" font-size="39" font-weight="700" fill="#58a6ff">07</text>
+      <text x="18" y="84" font-size="17" font-weight="500" fill="#eaf1fa">Laboratorios completados</text>
+    </g>
+    <g transform="translate(606 70)">
+      <rect width="260" height="112" rx="12" fill="#182538" stroke="#33465e"/>
+      <text x="18" y="53" font-size="34" font-weight="700" fill="#58a6ff">2024–25</text>
+      <text x="18" y="84" font-size="17" font-weight="500" fill="#eaf1fa">Evidencias fechadas</text>
+    </g>
+    <text x="34" y="223" font-size="16" fill="#b7c8dd">PDF originales · formación, no certificación profesional</text>
+  </g>
+</svg>
