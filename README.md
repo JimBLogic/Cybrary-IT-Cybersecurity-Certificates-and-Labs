@@ -1,4 +1,7 @@
 # 🚀 Cybrary IT & Cybersecurity Foundations Journey
+
+**English** · [Español](README.es.md)
+
 Welcome to my Cybrary IT & Cybersecurity Foundations learning journey! This repository documents my progress, achievements, and reflections as I navigate through courses and hands-on labs.
 
 [Visit My Cybrary Profile](https://app.cybrary.it/profile/JimBLogic)
