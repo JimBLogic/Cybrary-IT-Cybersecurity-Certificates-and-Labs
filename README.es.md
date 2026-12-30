@@ -72,6 +72,8 @@ Estos temas resumen los registros formativos; no son evaluaciones independientes
 
 ## Alcance de las evidencias
 
-Este repositorio indexa **16 registros fechados de finalización de cursos y laboratorios** de Cybrary. Los enlaces directos a los PDF permiten revisar el progreso formativo personal; no contienen soluciones de cursos ni acreditan experiencia profesional en seguridad o haber superado el examen de certificación CompTIA Security+. Las etiquetas Security+ identifican formación de Cybrary.
+Este repositorio indexa **16 registros fechados de finalización de cursos y laboratorios** de Cybrary. Los enlaces directos a los PDF permiten revisar el progreso formativo personal; no contienen soluciones de cursos ni acreditan experiencia profesional en seguridad o haber superado el examen de certificación CompTIA Security+. Las etiquetas Security+ identifican formación de Cybrary. Consulta las [preguntas frecuentes del emisor sobre certificados de finalización](https://help.cybrary.it/certificates-of-completion-faq), que explican la diferencia entre finalizar un curso y obtener una certificación profesional.
+
+Los registros documentan mi propia formación; los diseños de los certificados, nombres y marcas son materiales del emisor. Esta colección no reivindica la autoría de esos materiales ni concede derechos de reutilización. El perfil de Cybrary enlazado arriba es el registro de plataforma existente, no un registro público verificado de forma independiente para cada PDF.
 
 [Consulta el resto de mi formación y proyectos](https://jimblogic.github.io/certifications/).
