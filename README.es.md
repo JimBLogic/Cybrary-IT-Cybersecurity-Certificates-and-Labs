@@ -1,6 +1,6 @@
 # Portfolio de aprendizaje IT y ciberseguridad de Cybrary
 
-**Español** · [English](README.md) · [Portfolio profesional](https://jimblogic.github.io/#certifications)
+**Español** · [English](README.md) · [Portfolio profesional](https://jimblogic.github.io/certifications/)
 
 Registro de formación fundamental completada en IT y ciberseguridad, con enlaces directos a los PDF originales de finalización de cursos y laboratorios.
 
@@ -74,4 +74,4 @@ Estos temas resumen los registros formativos; no son evaluaciones independientes
 
 Este repositorio indexa **16 registros fechados de finalización de cursos y laboratorios** de Cybrary. Los enlaces directos a los PDF permiten revisar el progreso formativo personal; no contienen soluciones de cursos ni acreditan experiencia profesional en seguridad o haber superado el examen de certificación CompTIA Security+. Las etiquetas Security+ identifican formación de Cybrary.
 
-[Consulta el resto de mi formación y proyectos](https://jimblogic.github.io/#certifications).
+[Consulta el resto de mi formación y proyectos](https://jimblogic.github.io/certifications/).
