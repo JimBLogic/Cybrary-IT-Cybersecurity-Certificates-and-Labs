@@ -72,6 +72,8 @@ These topics summarise the training records, not independent technical proficien
 
 ## Evidence scope
 
-This repository indexes **16 dated course and lab completion records** from Cybrary. The direct PDF links above support review of personal training progress; they are not course solutions, professional security experience, or evidence of passing the CompTIA Security+ certification exam. The Security+ labels identify Cybrary coursework.
+This repository indexes **16 dated course and lab completion records** from Cybrary. The direct PDF links above support review of personal training progress; they are not course solutions, professional security experience, or evidence of passing the CompTIA Security+ certification exam. The Security+ labels identify Cybrary coursework. See the issuer’s [Certificates of Completion FAQ](https://help.cybrary.it/certificates-of-completion-faq), which explains the distinction between course completion and professional certification.
+
+The records document my own training; certificate designs, names and branding are the issuer’s materials. This collection does not claim ownership of those materials or grant reuse rights. The Cybrary profile linked above is the existing platform record, not an independently verified public record of each PDF.
 
 [Explore my wider training and projects](https://jimblogic.github.io/certifications/).
